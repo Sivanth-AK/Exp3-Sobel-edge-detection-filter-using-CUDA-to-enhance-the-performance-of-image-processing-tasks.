@@ -130,10 +130,12 @@ int main() {
 
 ## OUTPUT:
 original
+
 <img width="847" height="483" alt="image" src="https://github.com/user-attachments/assets/e870c408-4a89-42e0-8e25-1633fb988734" />
 
 
 sobel edge detection
+
 <img width="852" height="477" alt="image" src="https://github.com/user-attachments/assets/303e6668-db1b-4603-b969-77a27080cfac" />
 
 
